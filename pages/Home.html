@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio Santiago Rodrigues</title>
+  <import src="pages.js"></import>
+  <link href='HomeStyle.css' rel='stylesheet'>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans&display=swap">
+  
+  <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+</head>
+<body>
+
+  <div class="cabecalho">
+    <h2>Portifólio Santiago Rodrigues</h2>
+    <button id="logOut" style="right: 2rem;" onclick="window.location.href='../index.html'">Sair</button>
+  </div>
+
+  <div class="body">
+    <h2>Olá, eu sou</h2>
+    <h1>Santiago Rodrigues</h1>
+
+    <div class="botoes">
+      <button class="nav-button" onclick="mostrarSecao('sobre', this)">Sobre Mim</button>
+      <button class="nav-button" onclick="mostrarSecao('tecnologias', this)">Tecnologias</button>
+      <button class="nav-button" onclick="mostrarSecao('projetos', this)">Projetos</button>
+    </div>
+
+    <div id="conteudo-principal">
+      
+      <div id="sobre" class="divisao secao-conteudo">
+        <div style="border-right: 1px solid #b1a8b979" class="perfil">
+          <img style="width: 300px; border-radius: 50%" src="/imagens/ProfileImage.png" alt="Foto de Perfil">
+        </div>
+        <div class="conteudo">
+          <p>
+            Estudante de Engenharia de Software apaixonado por criar soluções inovadoras e interfaces intuitivas. 
+            Com foco em desenvolvimento Front-End, busco constantemente aprender novas tecnologias para construir 
+            experiências digitais incríveis.
+          </p>
+        </div>
+      </div>
+
+      <div id="tecnologias" class="divisao secao-conteudo">
+        <div class="conteudo">
+          <h2>Minhas Habilidades</h2>
+          <p>Tenho experiência com as seguintes tecnologias e ferramentas:</p>
+          <ul>
+            <li>Linguagens: HTML, CSS, JavaScript, Python</li>
+            <li>Frameworks: React (iniciante)</li>
+            <li>Ferramentas: Figma, Git, Pacote Office</li>
+            <li>Outros: Manutenção de Computadores</li>
+          </ul>
+        </div>
+        <div style="border-left: 1px solid #b1a8b9" class="perfil">
+          <img style="width: 300px;" src="/imagens/TecnologiesImage.png" alt="Ícones de Tecnologias">
+        </div>
+      </div>
+
+      <div id="projetos" class="divisao secao-conteudo">
+        <div class="conteudo" style="width: 100%; text-align: center;">
+            <h2>Meus Projetos</h2>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/santiago-silva-rodrigues" style="text-decoration: underline; color: white;">LinkedIn</a>
+            <h3>GitHub</h3>
+            <h4>Projetos em Python</h4>
+            <a href="https://github.com/Santiago-Rodrigues/Projetos_em_Python.git" style="text-decoration: underline; color: white;">GitHub</a>
+        </div>
+      </div>
+    
+    </div> </div> <script>
+    // Configuração do Firebase
+    
+    firebase.initializeApp(firebaseConfig);
+  </script>
+  
+  <script src="pages.js"></script>
+</body>
+</html>

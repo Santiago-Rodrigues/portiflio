@@ -1,0 +1,94 @@
+*{
+    font-family: 'DM Sans', sans-serif
+}
+
+body {
+    background-image: url("/imagens/background.jpg");
+    min-height: 100vh;
+    margin: 0;
+}
+
+.cabecalho {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 0.3rem;
+    background: #001a4b;
+}
+
+.cabecalho::after {
+    content: '';
+    position: absolute;
+    left: 5rem;
+    right: 5rem;
+    bottom: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.cabecalho button{
+    position: absolute;
+    background: rgba(255, 255, 255, 0);
+    color: white;
+    border: none;
+    padding: 0.5rem 1em;
+    border-radius: 10%;
+    cursor: pointer;
+    transition: box-shadow 1s ease, background 1s ease, color 1s ease;
+}
+
+.cabecalho button:hover {
+    box-shadow: inset 0 0 10px 15px rgba(252, 251, 251, 0.144), 1px 1px 50px rgba(255, 255, 255, 0.377);
+}
+
+.body{
+    padding: 50px;
+    color: white;  
+}
+
+.divisao{
+    display: flex;
+    flex-direction: row; 
+    margin-top: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    justify-content: center;
+    background-color: rgba(90, 90, 90, 0.158);
+}
+
+.perfil{
+    flex: 0.5;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+    margin: 10px;
+}
+.conteudo{
+    flex: 2;
+    padding: 10px;
+    margin: 10px;  
+}
+
+.botoes{
+    flex: 1; 
+    display: flex;
+    gap: 15px; 
+}
+
+.botoes button{
+    flex-grow: 1; 
+    cursor: pointer;
+    background: transparent;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    transition: background 0.3s ease;
+    font-size: 1rem;
+}
+
+.botoes button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

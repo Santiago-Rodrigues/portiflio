@@ -1,0 +1,26 @@
+mutation CreateSkill @auth(level: USER) {
+  skill_insert(data: { name: "JavaScript", proficiencyLevel: "Advanced", portfolioId: "550e8400-e29b-41d4-a716-446655440000" })
+}
+
+query ListSkills @auth(level: PUBLIC) {
+  skills {
+    id
+    name
+    proficiencyLevel
+  }
+}
+
+mutation UpdateProject @auth(level: USER) {
+  project_update(
+    id: "550e8400-e29b-41d4-a716-446655440000"
+    data: { title: "Updated Project Title" }
+  )
+}
+
+query GetPortfolio @auth(level: USER) {
+  portfolio(id: "550e8400-e29b-41d4-a716-446655440000") {
+    id
+    title
+    tagline
+  }
+}
